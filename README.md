@@ -1,7 +1,7 @@
 <table align="center">
   <tr>
     <td style="border: 4px solid white; padding: 4px;">
-      <img src="https://github.com/user-attachments/assets/bd791b77-54d3-4b88-b6e9-ff178371dc78" width="100%" alt="Banner" />
+      <img src="https://github.com/user-attachments/assets/6b954d56-a1eb-4135-8008-9170889c4cd5" width="100%" alt="Banner" />
     </td>
   </tr>
 </table>
