@@ -1,16 +1,34 @@
-## Hi there 👋
+<table align="center">
+  <tr>
+    <td style="border: 4px solid white; padding: 4px;">
+      <img src="https://github.com/user-attachments/assets/bd791b77-54d3-4b88-b6e9-ff178371dc78" width="100%" alt="Banner" />
+    </td>
+  </tr>
+</table>
 
-<!--
-**sjlyngdoh/sjlyngdoh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center"><i>Hello, I'm SJ Lyngdoh</i></h1>
 
-Here are some ideas to get you started:
+<h3 align="center"><i>"In due time..."</i></h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://github.com/user-attachments/assets/49234ea8-c967-4986-bf4e-f0c39b56f696" align="right" width="200" alt="Avatar" />
+
+<h3 align="left"><i>Overviews :</i></h3>
+
+<p align="left"><i>
+✦ I'm currently working on <b>...</b><br><br>
+
+✦ I'm currently learning <b>...</b><br><br>
+
+✦ I'm looking to collaborate on <b>...</b><br><br>
+
+✦ I'm looking for help with <b>...</b><br><br>
+
+✦ Socials -
+<a href="https://linktr.ee/sjlyngdoh">linktr.ee/sjlyngdoh</a><br><br>
+
+✦ Fun fact <b>...</b>
+</i></p>
+
+<h3 align="left"><i>Programming Languages :</i></h3>
+
+<p align="
