@@ -32,17 +32,10 @@
 <h3 align="left"><i>Programming Languages :</i></h3>
 
 <p align="left">
-
-<a href="#"><img src="https://raw.githubusercontent .com/devicons/devicon/master/icons/c/c-original.svg" width="40"/></a>&nbsp:&nbsp:
-
-<a href="#"><img src="https://raw.githubusercontent.com /devicons/devicon/master/icons/python/python-original.svg" width="40"/></a>&nbsp:&nbsp:
-
-<a href="#"><img src="https://raw.githubusercontent .com/devicons/devicon/master/icons/java/java-original.svg" width="40"/></a>&nbsp:&nbsp:
-
-<a href="#"><img src="https://raw.githubusercontent .com/devicons/devicon/master/icons/html5/html5-original -wordmark.svg" width="40"/></a>&nbsp:&nbsp:
-
-<a href="#"><img src="https://raw.githubusercontent .com/devicons/devicon/master/icons/css3/css3-original -wordmark.svg" width="40"/></a>&nbsp:&nbsp:
-
-<a href="#*><img src="https://raw.githubusercontent.com /devicons/devicon/master/icons/photoshop/photoshop-line .svg" width="40"/></a>&nbsp:&nbsp: 
-
+  <a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40" alt="C"/></a>&nbsp;&nbsp;
+  <a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" alt="Python"/></a>&nbsp;&nbsp;
+  <a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" alt="Java"/></a>&nbsp;&nbsp;
+  <a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40" alt="HTML5"/></a>&nbsp;&nbsp;
+  <a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40" alt="CSS3"/></a>&nbsp;&nbsp;
+  <a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" width="40" alt="Photoshop"/></a>
 </p>
