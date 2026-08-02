@@ -17,7 +17,7 @@
 <p align="left"><i>
 ✦ I'm currently working on <b>...</b><br><br>
 
-✦ I'm currently learning <b>...</b><br><br>
+✦ I'm currently learning <b>Python</b><br><br>
 
 ✦ I'm looking to collaborate on <b>...</b><br><br>
 
@@ -32,7 +32,6 @@
 <h3 align="left"><i>Programming Languages :</i></h3>
 
 <p align="left">
-  <a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40" alt="C"/></a>&nbsp;&nbsp;
   <a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" alt="Python"/></a>&nbsp;&nbsp;
   <a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" alt="Java"/></a>&nbsp;&nbsp;
   <a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40" alt="HTML5"/></a>&nbsp;&nbsp;
